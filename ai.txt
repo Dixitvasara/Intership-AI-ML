@@ -1,0 +1,14 @@
+Types of AI:-
+    1.Maching lerning(ml)   
+    2.Deap Learning
+
+types of ml:-
+    1.Supervised Learning(sl)
+        Types:-
+            1.Classification Algorithms
+            2.Regression alogoridhm
+                A:Simple Linear Regression
+                    formula:-
+                        Y= mX + C
+    2.UnSupervised Learning(usl)
+    3.Reinforcement Learning(rl)
